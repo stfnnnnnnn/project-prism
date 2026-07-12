@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <defs>
+    <radialGradient id="starBg" cx="35%" cy="30%" r="75%">
+      <stop offset="0%" stop-color="#ffe089" />
+      <stop offset="100%" stop-color="#f5a623" />
+    </radialGradient>
+    <radialGradient id="starSkin" cx="40%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#ffd2a0" />
+      <stop offset="100%" stop-color="#eba86e" />
+    </radialGradient>
+  </defs>
+  <circle cx="60" cy="60" r="58" fill="url(#starBg)" />
+  <circle cx="60" cy="66" r="34" fill="url(#starSkin)" />
+  <path d="M28 60 Q22 18 60 16 Q98 18 92 60 Q94 44 60 40 Q26 44 28 60 Z" fill="#e0703c" />
+  <path d="M30 50 q6 -14 14 -6 q4 -12 16 -8 q4 -12 16 0 q10 -6 14 8 q8 -6 12 8" stroke="#e0703c" stroke-width="6" fill="none" stroke-linecap="round" />
+  <path d="M40 66 q6 -4 12 0" stroke="#3b2a20" stroke-width="2.5" fill="none" stroke-linecap="round" />
+  <path d="M68 66 q6 -4 12 0" stroke="#3b2a20" stroke-width="2.5" fill="none" stroke-linecap="round" />
+  <circle cx="46" cy="72" r="5" fill="#3b2a20" />
+  <circle cx="74" cy="72" r="5" fill="#3b2a20" />
+  <circle cx="47.5" cy="70" r="1.5" fill="#ffffff" />
+  <circle cx="75.5" cy="70" r="1.5" fill="#ffffff" />
+  <circle cx="40" cy="82" r="2.5" fill="#c97b4a" />
+  <circle cx="48" cy="86" r="2.5" fill="#c97b4a" />
+  <circle cx="72" cy="86" r="2.5" fill="#c97b4a" />
+  <circle cx="80" cy="82" r="2.5" fill="#c97b4a" />
+  <path d="M44 88 Q60 100 76 88" stroke="#a15c3e" stroke-width="4" fill="none" stroke-linecap="round" />
+</svg>

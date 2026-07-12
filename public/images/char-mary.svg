@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400">
+  <defs>
+    <radialGradient id="marySkin" cx="42%" cy="35%" r="70%">
+      <stop offset="0%" stop-color="#ffd0a0" />
+      <stop offset="100%" stop-color="#eba86e" />
+    </radialGradient>
+    <linearGradient id="maryHair" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffdb7a" />
+      <stop offset="100%" stop-color="#e0a52e" />
+    </linearGradient>
+    <linearGradient id="maryOveralls" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5b9dff" />
+      <stop offset="100%" stop-color="#2f6fe0" />
+    </linearGradient>
+    <linearGradient id="maryShirt" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffe27a" />
+      <stop offset="100%" stop-color="#f6c94a" />
+    </linearGradient>
+  </defs>
+
+  <ellipse cx="150" cy="388" rx="70" ry="10" fill="#000000" opacity="0.1" />
+
+  <!-- legs -->
+  <rect x="118" y="290" width="24" height="80" rx="10" fill="url(#maryShirt)" />
+  <rect x="158" y="290" width="24" height="80" rx="10" fill="url(#maryShirt)" />
+  <ellipse cx="128" cy="378" rx="20" ry="12" fill="#ffffff" stroke="#3a86ff" stroke-width="4" />
+  <ellipse cx="172" cy="378" rx="20" ry="12" fill="#ffffff" stroke="#3a86ff" stroke-width="4" />
+
+  <!-- arms -->
+  <rect x="82" y="205" width="22" height="72" rx="11" fill="url(#maryShirt)" transform="rotate(-12 93 205)" />
+  <rect x="196" y="205" width="22" height="72" rx="11" fill="url(#maryShirt)" transform="rotate(12 207 205)" />
+  <circle cx="82" cy="272" r="13" fill="url(#marySkin)" />
+  <circle cx="218" cy="272" r="13" fill="url(#marySkin)" />
+
+  <!-- overalls -->
+  <path d="M108 200 Q150 184 192 200 L200 300 Q150 316 100 300 Z" fill="url(#maryOveralls)" />
+  <!-- shirt underneath -->
+  <path d="M120 196 Q150 210 180 196 L184 224 Q150 236 116 224 Z" fill="url(#maryShirt)" />
+  <path d="M114 202 Q150 216 186 202" stroke="#ffffff" stroke-width="3" opacity="0.35" fill="none" stroke-linecap="round" />
+  <!-- overall straps -->
+  <rect x="122" y="188" width="14" height="30" rx="4" fill="url(#maryOveralls)" />
+  <rect x="164" y="188" width="14" height="30" rx="4" fill="url(#maryOveralls)" />
+  <circle cx="129" cy="222" r="4" fill="#1f5bb8" />
+  <circle cx="171" cy="222" r="4" fill="#1f5bb8" />
+
+  <!-- neck -->
+  <rect x="138" y="150" width="24" height="30" rx="8" fill="url(#marySkin)" />
+
+  <!-- head -->
+  <circle cx="150" cy="120" r="58" fill="url(#marySkin)" />
+  <ellipse cx="128" cy="98" rx="20" ry="12" fill="#ffffff" opacity="0.22" />
+
+  <!-- hair: side ponytail, blonde -->
+  <path d="M92 118 Q88 68 150 60 Q212 68 208 118 Q212 100 150 88 Q88 100 92 118 Z" fill="url(#maryHair)" />
+  <path d="M204 108 Q234 118 226 158 Q220 176 206 168 Q216 140 200 118 Z" fill="url(#maryHair)" />
+  <circle cx="206" cy="112" r="7" fill="#3a86ff" />
+
+  <!-- fringe -->
+  <path d="M100 108 Q150 82 200 108 Q198 92 150 86 Q102 92 100 108 Z" fill="url(#maryHair)" />
+
+  <!-- eyebrows -->
+  <path d="M118 108 q10 -6 20 -1" stroke="#a5761f" stroke-width="3.5" fill="none" stroke-linecap="round" />
+  <path d="M162 107 q10 -5 20 1" stroke="#a5761f" stroke-width="3.5" fill="none" stroke-linecap="round" />
+
+  <!-- face -->
+  <circle cx="128" cy="122" r="7" fill="#3b2a20" />
+  <circle cx="172" cy="122" r="7" fill="#3b2a20" />
+  <circle cx="130" cy="119.5" r="2" fill="#ffffff" />
+  <circle cx="174" cy="119.5" r="2" fill="#ffffff" />
+  <circle cx="118" cy="140" r="9" fill="#f6c94a" opacity="0.55" />
+  <circle cx="182" cy="140" r="9" fill="#f6c94a" opacity="0.55" />
+  <path d="M128 152 Q150 166 172 152" stroke="#a15c3e" stroke-width="4" fill="none" stroke-linecap="round" />
+</svg>

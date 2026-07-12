@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <defs>
+    <radialGradient id="blossomBg" cx="35%" cy="30%" r="75%">
+      <stop offset="0%" stop-color="#ffc2d9" />
+      <stop offset="100%" stop-color="#ec6f9c" />
+    </radialGradient>
+    <radialGradient id="blossomSkin" cx="40%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#ffd9b8" />
+      <stop offset="100%" stop-color="#f2b988" />
+    </radialGradient>
+  </defs>
+  <circle cx="60" cy="60" r="58" fill="url(#blossomBg)" />
+  <circle cx="60" cy="66" r="34" fill="url(#blossomSkin)" />
+  <circle cx="24" cy="54" r="14" fill="#3b2a20" />
+  <circle cx="96" cy="54" r="14" fill="#3b2a20" />
+  <path d="M28 58 Q26 26 60 24 Q94 26 92 58 Q90 42 60 40 Q30 42 28 58 Z" fill="#3b2a20" />
+  <path d="M40 66 q6 -4 12 0" stroke="#2e2016" stroke-width="2.5" fill="none" stroke-linecap="round" />
+  <path d="M68 66 q6 -4 12 0" stroke="#2e2016" stroke-width="2.5" fill="none" stroke-linecap="round" />
+  <circle cx="46" cy="72" r="5" fill="#3b2a20" />
+  <circle cx="74" cy="72" r="5" fill="#3b2a20" />
+  <circle cx="47.5" cy="70" r="1.5" fill="#ffffff" />
+  <circle cx="75.5" cy="70" r="1.5" fill="#ffffff" />
+  <circle cx="40" cy="82" r="2.5" fill="#e888ab" />
+  <circle cx="80" cy="82" r="2.5" fill="#e888ab" />
+  <path d="M44 88 Q60 100 76 88" stroke="#a15c3e" stroke-width="4" fill="none" stroke-linecap="round" />
+</svg>
