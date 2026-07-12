@@ -7,6 +7,7 @@ import { ScenarioNode } from '@/types/scenario';
 import { ChoiceTier } from '@/types/choice';
 import { personalize, playClickSound } from '@/lib/helpers';
 import { useTypewriter } from '@/lib/useTypewriter';
+import { useIsDesktop } from '@/lib/useIsDesktop';
 import DialogueBox from './DialogueBox';
 import ChoiceButton from './ChoiceButton';
 import FeedbackBanner from './FeedbackBanner';
@@ -45,12 +46,15 @@ export default function ScenarioScene({
   const { displayed, done, skip } = useTypewriter(dialogueText);
   const [optionsVisible, setOptionsVisible] = useState(false);
   const [selectedIndex, setSelectedIndex] = useState<number | null>(null);
+  const isDesktop = useIsDesktop();
 
+  // Desktop reveals choices hands-free a beat after typing finishes. Mobile has
+  // no such auto-reveal — the arrow button is the only thing that shows choices there.
   useEffect(() => {
-    if (!done) return;
+    if (!done || !isDesktop) return;
     const t = setTimeout(() => setOptionsVisible(true), 500);
     return () => clearTimeout(t);
-  }, [done]);
+  }, [done, isDesktop]);
 
   const isDecision = node.choices.length >= 2;
   const isBridge = node.choices.length === 1;
@@ -59,6 +63,14 @@ export default function ScenarioScene({
 
   const handleDialogueClick = () => {
     if (!done) skip();
+  };
+
+  // Mobile-only "Next" button: only appears once the line has fully typed out,
+  // and only tapping it reveals the choices — never automatic.
+  const showContinueButton = (isDecision || isBridge) && !selectedChoice && !optionsVisible && done;
+  const handleContinueToChoices = () => {
+    playClickSound();
+    setOptionsVisible(true);
   };
 
   const handleChoiceClick = (idx: number) => {
@@ -111,10 +123,12 @@ export default function ScenarioScene({
         />
       </div>
 
-      {/* Phone/tablet: full-width bottom sheet, replacing the dialogue box (already read) so it never overlaps the character.
-          Wide desktop (lg+, 1024px+): floating panel beside the character instead, well clear of it. */}
+      {/* Choices: a separate bottom sheet, not nested inside the dialogue box.
+          Phone/tablet: full-width, replaces the dialogue box (already read); capped
+          height + internal scroll so a long 3-choice stack can never grow into the character.
+          Desktop (lg+): floating panel beside the character. */}
       {choosing && (
-        <div className="absolute inset-x-3 bottom-3 lg:inset-x-auto lg:right-8 lg:bottom-[23vh] lg:w-[340px] flex flex-col gap-2.5 lg:gap-3 z-20">
+        <div className="absolute inset-x-3 bottom-3 max-h-[34vh] overflow-y-auto lg:inset-x-auto lg:right-8 lg:bottom-[23vh] lg:w-[340px] lg:max-h-none lg:overflow-visible flex flex-col gap-2.5 lg:gap-3 z-20">
           {choiceButtons}
         </div>
       )}
@@ -125,7 +139,13 @@ export default function ScenarioScene({
           choosing ? 'hidden lg:block' : ''
         }`}
       >
-        <DialogueBox characterName={character.name} displayedText={displayed} isTyping={!done} />
+        <DialogueBox
+          characterName={character.name}
+          displayedText={displayed}
+          isTyping={!done}
+          showContinue={showContinueButton}
+          onContinue={handleContinueToChoices}
+        />
       </div>
 
       {selectedChoice && isDecision && (

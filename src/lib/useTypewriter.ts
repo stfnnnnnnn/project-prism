@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 
-export function useTypewriter(text: string, speed = 55) {
+export function useTypewriter(text: string, speed = 45) {
   const [count, setCount] = useState(0);
 
   useEffect(() => {
