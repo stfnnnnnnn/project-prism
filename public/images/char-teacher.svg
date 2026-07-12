@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400">
+  <defs>
+    <radialGradient id="coachSkin" cx="42%" cy="35%" r="70%">
+      <stop offset="0%" stop-color="#ecb480" />
+      <stop offset="100%" stop-color="#c98c56" />
+    </radialGradient>
+    <linearGradient id="coachHair" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3a2c20" />
+      <stop offset="100%" stop-color="#1c150e" />
+    </linearGradient>
+    <linearGradient id="coachShirt" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#45c2ae" />
+      <stop offset="100%" stop-color="#237c6f" />
+    </linearGradient>
+    <linearGradient id="coachPants" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3f527a" />
+      <stop offset="100%" stop-color="#242e47" />
+    </linearGradient>
+    <linearGradient id="coachCap" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5b9dff" />
+      <stop offset="100%" stop-color="#2f6fe0" />
+    </linearGradient>
+  </defs>
+
+  <ellipse cx="150" cy="388" rx="76" ry="10" fill="#000000" opacity="0.1" />
+
+  <!-- legs -->
+  <rect x="114" y="284" width="28" height="86" rx="10" fill="url(#coachPants)" />
+  <rect x="158" y="284" width="28" height="86" rx="10" fill="url(#coachPants)" />
+  <ellipse cx="126" cy="378" rx="22" ry="12" fill="#ffffff" stroke="#9aa0a6" stroke-width="4" />
+  <ellipse cx="174" cy="378" rx="22" ry="12" fill="#ffffff" stroke="#9aa0a6" stroke-width="4" />
+
+  <!-- arms -->
+  <rect x="70" y="200" width="24" height="76" rx="12" fill="url(#coachShirt)" transform="rotate(-10 82 200)" />
+  <rect x="206" y="200" width="24" height="76" rx="12" fill="url(#coachShirt)" transform="rotate(10 218 200)" />
+  <circle cx="74" cy="272" r="14" fill="url(#coachSkin)" />
+  <circle cx="226" cy="272" r="14" fill="url(#coachSkin)" />
+
+  <!-- body -->
+  <path d="M100 186 Q150 166 200 186 L210 296 Q150 314 90 296 Z" fill="url(#coachShirt)" />
+  <path d="M136 190 L150 210 L164 190 L156 250 L144 250 Z" fill="#ffffff" opacity="0.85" />
+  <path d="M108 196 Q150 214 192 196" stroke="#ffffff" stroke-width="3" opacity="0.3" fill="none" stroke-linecap="round" />
+
+  <!-- whistle -->
+  <path d="M150 210 Q140 234 148 250" stroke="#e0b038" stroke-width="4" fill="none" />
+  <ellipse cx="148" cy="254" rx="10" ry="7" fill="#e0b038" />
+
+  <!-- neck -->
+  <rect x="136" y="150" width="28" height="28" rx="8" fill="url(#coachSkin)" />
+
+  <!-- head -->
+  <circle cx="150" cy="118" r="56" fill="url(#coachSkin)" />
+  <ellipse cx="128" cy="98" rx="18" ry="11" fill="#ffffff" opacity="0.2" />
+
+  <!-- hair -->
+  <path d="M96 118 Q92 70 150 66 Q208 70 204 118 L204 100 Q150 84 96 100 Z" fill="url(#coachHair)" />
+
+  <!-- cap -->
+  <path d="M92 96 Q150 60 208 96 Q208 82 150 74 Q92 82 92 96 Z" fill="url(#coachCap)" />
+  <ellipse cx="150" cy="96" rx="60" ry="10" fill="url(#coachCap)" />
+  <path d="M150 74 Q186 66 208 82 Q190 78 150 82 Z" fill="url(#coachCap)" />
+
+  <!-- eyebrows -->
+  <path d="M116 108 q14 -10 28 -2" stroke="#1c150e" stroke-width="4" fill="none" stroke-linecap="round" />
+  <path d="M156 108 q14 -10 28 -2" stroke="#1c150e" stroke-width="4" fill="none" stroke-linecap="round" />
+
+  <!-- face -->
+  <circle cx="130" cy="122" r="6" fill="#1c150e" />
+  <circle cx="170" cy="122" r="6" fill="#1c150e" />
+  <circle cx="132" cy="119.5" r="1.8" fill="#ffffff" />
+  <circle cx="172" cy="119.5" r="1.8" fill="#ffffff" />
+  <path d="M130 148 Q150 162 170 148" stroke="#8a4a2a" stroke-width="4" fill="none" stroke-linecap="round" />
+</svg>

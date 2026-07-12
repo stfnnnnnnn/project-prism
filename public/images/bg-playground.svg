@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" preserveAspectRatio="xMidYMax slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#a9ddff" />
+      <stop offset="55%" stop-color="#cdeaff" />
+      <stop offset="100%" stop-color="#f2f9ff" />
+    </linearGradient>
+    <linearGradient id="grass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#a4dd7c" />
+      <stop offset="100%" stop-color="#6fb84c" />
+    </linearGradient>
+    <radialGradient id="sunGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff3b0" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#fff3b0" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="vignettePg" cx="50%" cy="42%" r="75%">
+      <stop offset="60%" stop-color="#000000" stop-opacity="0" />
+      <stop offset="100%" stop-color="#1a3a5c" stop-opacity="0.14" />
+    </radialGradient>
+  </defs>
+
+  <rect x="0" y="0" width="800" height="600" fill="url(#sky)" />
+
+  <!-- soft prism rainbow arc -->
+  <g fill="none" opacity="0.4" stroke-linecap="round">
+    <path d="M180 260 A260 260 0 0 1 690 260" stroke="#ef4444" stroke-width="5" />
+    <path d="M180 260 A260 260 0 0 1 690 260" stroke="#f97316" stroke-width="5" transform="translate(0 7)" />
+    <path d="M180 260 A260 260 0 0 1 690 260" stroke="#eab308" stroke-width="5" transform="translate(0 14)" />
+    <path d="M180 260 A260 260 0 0 1 690 260" stroke="#22c55e" stroke-width="5" transform="translate(0 21)" />
+    <path d="M180 260 A260 260 0 0 1 690 260" stroke="#3b82f6" stroke-width="5" transform="translate(0 28)" />
+    <path d="M180 260 A260 260 0 0 1 690 260" stroke="#a855f7" stroke-width="5" transform="translate(0 35)" />
+  </g>
+
+  <circle cx="670" cy="110" r="90" fill="url(#sunGlow)" />
+  <circle cx="670" cy="110" r="46" fill="#ffe082" />
+
+  <g fill="#ffffff" opacity="0.9">
+    <ellipse cx="140" cy="100" rx="55" ry="26" />
+    <ellipse cx="185" cy="90" rx="40" ry="22" />
+    <ellipse cx="95" cy="95" rx="35" ry="20" />
+    <ellipse cx="430" cy="70" rx="50" ry="24" />
+    <ellipse cx="470" cy="60" rx="34" ry="18" />
+  </g>
+
+  <!-- distant birds -->
+  <g stroke="#5a7a95" stroke-width="3" fill="none" opacity="0.55" stroke-linecap="round">
+    <path d="M330 130 q8 -10 16 0 q8 -10 16 0" />
+    <path d="M375 150 q6 -8 12 0 q6 -8 12 0" />
+  </g>
+
+  <!-- distant trees -->
+  <g>
+    <rect x="60" y="270" width="10" height="60" fill="#8a5a3b" />
+    <circle cx="65" cy="255" r="34" fill="#5fae5a" />
+    <rect x="730" y="260" width="10" height="65" fill="#8a5a3b" />
+    <circle cx="735" cy="245" r="38" fill="#4f9e4f" />
+    <rect x="690" y="280" width="8" height="50" fill="#8a5a3b" />
+    <circle cx="694" cy="268" r="28" fill="#5fae5a" />
+  </g>
+
+  <!-- swing set -->
+  <g stroke="#9a6b3f" stroke-width="6" stroke-linecap="round" fill="none">
+    <path d="M110 330 L150 220 L190 330" />
+    <line x1="150" y1="220" x2="150" y2="228" />
+    <line x1="132" y1="228" x2="126" y2="300" />
+    <line x1="168" y1="228" x2="174" y2="300" />
+  </g>
+  <rect x="118" y="300" width="16" height="7" rx="3" fill="#e07a5f" />
+  <rect x="166" y="300" width="16" height="7" rx="3" fill="#3a86ff" />
+
+  <!-- jungle gym dome -->
+  <g stroke="#f2994a" stroke-width="5" fill="none" opacity="0.9">
+    <path d="M600 335 A55 55 0 0 1 710 335" />
+    <path d="M600 335 A30 65 0 0 1 655 280" />
+    <path d="M710 335 A30 65 0 0 1 655 280" />
+    <line x1="605" y1="335" x2="705" y2="335" />
+  </g>
+
+  <!-- grass field -->
+  <path d="M0 360 Q400 320 800 360 L800 600 L0 600 Z" fill="url(#grass)" />
+  <path d="M0 360 Q400 320 800 360" stroke="#8fce62" stroke-width="6" fill="none" opacity="0.6" />
+
+  <!-- tug of war rope line -->
+  <path d="M0 430 Q400 410 800 430" stroke="#c98a4b" stroke-width="8" fill="none" stroke-dasharray="18 10" stroke-linecap="round" opacity="0.85" />
+
+  <!-- grass texture blades -->
+  <g stroke="#5fae4a" stroke-width="4" stroke-linecap="round" opacity="0.6">
+    <path d="M40 520 q4 -18 0 -30" />
+    <path d="M90 540 q4 -18 0 -30" />
+    <path d="M660 530 q4 -18 0 -30" />
+    <path d="M720 545 q4 -18 0 -30" />
+    <path d="M400 560 q4 -18 0 -30" />
+    <path d="M250 550 q4 -18 0 -30" />
+    <path d="M550 555 q4 -18 0 -30" />
+    <path d="M150 575 q4 -18 0 -30" />
+    <path d="M600 580 q4 -18 0 -30" />
+  </g>
+
+  <rect x="0" y="0" width="800" height="600" fill="url(#vignettePg)" />
+</svg>

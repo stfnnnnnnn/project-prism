@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <defs>
+    <radialGradient id="cometBg" cx="35%" cy="30%" r="75%">
+      <stop offset="0%" stop-color="#a4dcff" />
+      <stop offset="100%" stop-color="#4f9de0" />
+    </radialGradient>
+    <radialGradient id="cometSkin" cx="40%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#f2c39a" />
+      <stop offset="100%" stop-color="#d9a066" />
+    </radialGradient>
+  </defs>
+  <circle cx="60" cy="60" r="58" fill="url(#cometBg)" />
+  <circle cx="60" cy="66" r="34" fill="url(#cometSkin)" />
+  <path d="M26 58 Q24 24 60 22 Q96 24 94 58 Q92 40 60 38 Q28 40 26 58 Z" fill="#2b2118" />
+  <path d="M26 56 Q30 30 60 28" stroke="#2b2118" stroke-width="10" fill="none" stroke-linecap="round" />
+  <path d="M40 66 q6 -4 12 0" stroke="#1a1410" stroke-width="2.5" fill="none" stroke-linecap="round" />
+  <path d="M68 66 q6 -4 12 0" stroke="#1a1410" stroke-width="2.5" fill="none" stroke-linecap="round" />
+  <circle cx="46" cy="72" r="5" fill="#2b2118" />
+  <circle cx="74" cy="72" r="5" fill="#2b2118" />
+  <circle cx="47.5" cy="70" r="1.5" fill="#ffffff" />
+  <circle cx="75.5" cy="70" r="1.5" fill="#ffffff" />
+  <path d="M44 88 Q60 98 76 88" stroke="#8a4a2a" stroke-width="4" fill="none" stroke-linecap="round" />
+</svg>

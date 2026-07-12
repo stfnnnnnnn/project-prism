@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" preserveAspectRatio="xMidYMax slice">
+  <defs>
+    <linearGradient id="wall2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff3e0" />
+      <stop offset="100%" stop-color="#ffe3c2" />
+    </linearGradient>
+    <linearGradient id="floorTile" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f4ede1" />
+      <stop offset="100%" stop-color="#e3d5bd" />
+    </linearGradient>
+    <linearGradient id="sky3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#bfe4ff" />
+      <stop offset="100%" stop-color="#eef8ff" />
+    </linearGradient>
+    <radialGradient id="vignetteCf" cx="50%" cy="40%" r="75%">
+      <stop offset="60%" stop-color="#000000" stop-opacity="0" />
+      <stop offset="100%" stop-color="#7a4a1a" stop-opacity="0.13" />
+    </radialGradient>
+  </defs>
+
+  <rect x="0" y="0" width="800" height="600" fill="url(#wall2)" />
+
+  <!-- high windows row -->
+  <g>
+    <rect x="60" y="50" width="120" height="90" rx="8" fill="#c99a68" />
+    <rect x="70" y="60" width="100" height="70" fill="url(#sky3)" />
+    <rect x="115" y="60" width="6" height="70" fill="#c99a68" />
+    <rect x="260" y="50" width="120" height="90" rx="8" fill="#c99a68" />
+    <rect x="270" y="60" width="100" height="70" fill="url(#sky3)" />
+    <rect x="315" y="60" width="6" height="70" fill="#c99a68" />
+    <rect x="460" y="50" width="120" height="90" rx="8" fill="#c99a68" />
+    <rect x="470" y="60" width="100" height="70" fill="url(#sky3)" />
+    <rect x="515" y="60" width="6" height="70" fill="#c99a68" />
+    <rect x="640" y="50" width="120" height="90" rx="8" fill="#c99a68" />
+    <rect x="650" y="60" width="100" height="70" fill="url(#sky3)" />
+    <rect x="695" y="60" width="6" height="70" fill="#c99a68" />
+  </g>
+
+  <!-- sunbeam through a window, refracting into a soft rainbow -->
+  <g opacity="0.45">
+    <polygon points="290,140 350,140 420,400 340,400" fill="#ffffff" opacity="0.3" />
+    <polygon points="292,140 302,140 358,400 344,400" fill="#ef4444" opacity="0.26" />
+    <polygon points="300,140 310,140 368,400 354,400" fill="#f97316" opacity="0.22" />
+    <polygon points="308,140 318,140 378,400 364,400" fill="#eab308" opacity="0.2" />
+    <polygon points="316,140 326,140 388,400 374,400" fill="#22c55e" opacity="0.2" />
+    <polygon points="324,140 334,140 398,400 384,400" fill="#3b82f6" opacity="0.2" />
+    <polygon points="332,140 342,140 408,400 394,400" fill="#a855f7" opacity="0.22" />
+  </g>
+
+  <!-- serving counter -->
+  <rect x="0" y="170" width="800" height="70" fill="#f2994a" opacity="0.85" />
+  <rect x="0" y="170" width="800" height="10" fill="#e0703c" />
+  <g fill="#ffffff" opacity="0.5">
+    <rect x="40" y="195" width="40" height="30" rx="4" />
+    <rect x="110" y="195" width="40" height="30" rx="4" />
+    <rect x="650" y="195" width="40" height="30" rx="4" />
+    <rect x="720" y="195" width="40" height="30" rx="4" />
+  </g>
+
+  <!-- floor -->
+  <path d="M0 400 Q400 372 800 400 L800 600 L0 600 Z" fill="url(#floorTile)" />
+  <g stroke="#d3c2a4" stroke-width="2">
+    <path d="M0 450 Q400 425 800 450" fill="none" />
+    <path d="M0 500 Q400 478 800 500" fill="none" />
+    <path d="M0 550 Q400 531 800 550" fill="none" />
+    <path d="M200 410 L160 596" fill="none" />
+    <path d="M400 400 L400 600" fill="none" />
+    <path d="M600 410 L640 596" fill="none" />
+  </g>
+
+  <!-- cafeteria tables with benches -->
+  <g fill="#8ecae6" stroke="#5e9bb8" stroke-width="4">
+    <rect x="60" y="470" width="190" height="16" rx="6" />
+    <rect x="70" y="486" width="170" height="10" rx="4" fill="#6badd1" stroke="none" />
+    <rect x="70" y="500" width="170" height="10" rx="4" fill="#6badd1" stroke="none" opacity="0.7" />
+
+    <rect x="550" y="470" width="190" height="16" rx="6" />
+    <rect x="560" y="486" width="170" height="10" rx="4" fill="#6badd1" stroke="none" />
+    <rect x="560" y="500" width="170" height="10" rx="4" fill="#6badd1" stroke="none" opacity="0.7" />
+  </g>
+
+  <rect x="0" y="0" width="800" height="600" fill="url(#vignetteCf)" />
+</svg>

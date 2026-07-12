@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400">
+  <defs>
+    <radialGradient id="leaSkin" cx="42%" cy="35%" r="70%">
+      <stop offset="0%" stop-color="#ffd7ab" />
+      <stop offset="100%" stop-color="#eab27f" />
+    </radialGradient>
+    <linearGradient id="leaHair" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8a6248" />
+      <stop offset="100%" stop-color="#54392a" />
+    </linearGradient>
+    <linearGradient id="leaCardigan" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f08a63" />
+      <stop offset="100%" stop-color="#c9573a" />
+    </linearGradient>
+    <linearGradient id="leaSkirt" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f08a63" />
+      <stop offset="100%" stop-color="#b4492e" />
+    </linearGradient>
+  </defs>
+
+  <ellipse cx="150" cy="388" rx="74" ry="10" fill="#000000" opacity="0.1" />
+
+  <!-- legs -->
+  <rect x="118" y="300" width="26" height="72" rx="10" fill="#6b543f" />
+  <rect x="156" y="300" width="26" height="72" rx="10" fill="#6b543f" />
+  <ellipse cx="130" cy="378" rx="20" ry="11" fill="#3b2a20" />
+  <ellipse cx="170" cy="378" rx="20" ry="11" fill="#3b2a20" />
+
+  <!-- skirt -->
+  <path d="M96 250 Q150 236 204 250 L214 306 Q150 326 86 306 Z" fill="url(#leaSkirt)" />
+  <path d="M104 258 Q150 270 196 258" stroke="#ffffff" stroke-width="2.5" opacity="0.25" fill="none" stroke-linecap="round" />
+
+  <!-- arms (cardigan sleeves) -->
+  <rect x="72" y="196" width="24" height="80" rx="12" fill="url(#leaCardigan)" transform="rotate(-8 84 196)" />
+  <rect x="204" y="196" width="24" height="80" rx="12" fill="url(#leaCardigan)" transform="rotate(8 216 196)" />
+  <circle cx="76" cy="270" r="13" fill="url(#leaSkin)" />
+  <circle cx="224" cy="270" r="13" fill="url(#leaSkin)" />
+
+  <!-- cardigan body -->
+  <path d="M100 186 Q150 168 200 186 L210 262 Q150 280 90 262 Z" fill="url(#leaCardigan)" />
+  <!-- blouse underneath -->
+  <path d="M132 190 L150 214 L168 190 L162 246 L138 246 Z" fill="#fdf1e3" />
+  <!-- cardigan button placket -->
+  <line x1="150" y1="214" x2="150" y2="262" stroke="#a04227" stroke-width="3" />
+  <circle cx="150" cy="228" r="2.6" fill="#a04227" />
+  <circle cx="150" cy="242" r="2.6" fill="#a04227" />
+
+  <!-- neck -->
+  <rect x="136" y="150" width="28" height="28" rx="8" fill="url(#leaSkin)" />
+
+  <!-- head -->
+  <circle cx="150" cy="118" r="56" fill="url(#leaSkin)" />
+  <ellipse cx="128" cy="98" rx="18" ry="11" fill="#ffffff" opacity="0.2" />
+
+  <!-- hair (bun + soft waves) -->
+  <path d="M95 122 Q88 66 150 62 Q212 66 205 122 Q210 104 150 90 Q90 104 95 122 Z" fill="url(#leaHair)" />
+  <circle cx="150" cy="58" r="20" fill="url(#leaHair)" />
+  <path d="M100 112 Q96 128 104 140" stroke="url(#leaHair)" stroke-width="8" fill="none" stroke-linecap="round" />
+  <path d="M200 112 Q204 128 196 140" stroke="url(#leaHair)" stroke-width="8" fill="none" stroke-linecap="round" />
+
+  <!-- eyebrows (peeking above glasses) -->
+  <path d="M116 104 q12 -6 24 -1" stroke="#54392a" stroke-width="3" fill="none" stroke-linecap="round" />
+  <path d="M160 103 q12 -5 24 1" stroke="#54392a" stroke-width="3" fill="none" stroke-linecap="round" />
+
+  <!-- glasses -->
+  <circle cx="128" cy="122" r="14" fill="#ffffff" opacity="0.15" stroke="#5b4636" stroke-width="3" />
+  <circle cx="172" cy="122" r="14" fill="#ffffff" opacity="0.15" stroke="#5b4636" stroke-width="3" />
+  <line x1="142" y1="122" x2="158" y2="122" stroke="#5b4636" stroke-width="3" />
+
+  <!-- face -->
+  <circle cx="128" cy="122" r="5" fill="#3b2a20" />
+  <circle cx="172" cy="122" r="5" fill="#3b2a20" />
+  <circle cx="129.5" cy="120" r="1.5" fill="#ffffff" />
+  <circle cx="173.5" cy="120" r="1.5" fill="#ffffff" />
+  <circle cx="120" cy="140" r="8" fill="#e0703c" opacity="0.35" />
+  <circle cx="180" cy="140" r="8" fill="#e0703c" opacity="0.35" />
+  <path d="M130 150 Q150 162 170 150" stroke="#8a4a2a" stroke-width="4" fill="none" stroke-linecap="round" />
+</svg>

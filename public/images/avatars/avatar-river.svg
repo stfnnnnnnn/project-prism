@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <defs>
+    <radialGradient id="riverBg" cx="35%" cy="30%" r="75%">
+      <stop offset="0%" stop-color="#b0e8c4" />
+      <stop offset="100%" stop-color="#4fae76" />
+    </radialGradient>
+    <radialGradient id="riverSkin" cx="40%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#dda06c" />
+      <stop offset="100%" stop-color="#b97c48" />
+    </radialGradient>
+  </defs>
+  <circle cx="60" cy="60" r="58" fill="url(#riverBg)" />
+  <circle cx="60" cy="66" r="34" fill="url(#riverSkin)" />
+  <path d="M28 52 Q28 30 60 28 Q92 30 92 52 Q80 40 60 40 Q40 40 28 52 Z" fill="#4a2f18" />
+  <path d="M40 66 q6 -4 12 0" stroke="#2b2118" stroke-width="2.5" fill="none" stroke-linecap="round" />
+  <path d="M68 66 q6 -4 12 0" stroke="#2b2118" stroke-width="2.5" fill="none" stroke-linecap="round" />
+  <circle cx="46" cy="72" r="5" fill="#2b2118" />
+  <circle cx="74" cy="72" r="5" fill="#2b2118" />
+  <circle cx="47.5" cy="70" r="1.5" fill="#ffffff" />
+  <circle cx="75.5" cy="70" r="1.5" fill="#ffffff" />
+  <path d="M44 86 Q60 100 76 86 L70 90 Q60 96 50 90 Z" fill="#ffffff" />
+  <path d="M44 86 Q60 96 76 86" stroke="#7a4a2a" stroke-width="4" fill="none" stroke-linecap="round" />
+</svg>
